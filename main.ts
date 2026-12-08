@@ -15,7 +15,7 @@ Workflow:
 3. Animate scene by scene, same seed and negative prompt.
 4. Sound pass: rain loop + lantern hum in every scene.
 5. Grade pass: amber grade, grain, upscale.
-6. Consistency check vs the sheet; if Milo drifts, re-paste the locks and regenerate.
+6. Drift check: eyes, scarf knot, lantern glow in every scene; if any differ, re-paste the locks and regenerate.
 Settings: fixed seed, one negative prompt (no extra animals, no text, no warped paws), 24fps, 16:9, upscale + light grain.
 Scenes: 1. Rainy street, Milo walks, lantern dark. 2. Milo finds the lantern, glow flickers on. 3. Lantern lights the alley, rain sparkles amber. 4. Finale: Milo holds the lantern high, street glows warm.`;
 
